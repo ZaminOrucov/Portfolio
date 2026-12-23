@@ -10,300 +10,212 @@
    
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
+    <script>document.documentElement.classList.add("js");try{if(localStorage.getItem("theme")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}</script>
     <link rel="icon" type="image/png" href="Zamin.png">
     <link rel="apple-touch-icon" href="Zamin.png">
 </head>
 
 <body>
+<div class="progress" id="progress"></div>
 
-   
-    <nav class="navbar">
-        <div class="container nav-flex">
-            <a href="" class="logo">Zamin <span>Orucov</span></a>
-            <ul class="nav-links">
-                <li><a href="">Ana Səhifə</a></li>
-                <li><a href="#about">Haqqımda</a></li>
-                <li><a href="#skills">Texnologiyalar</a></li>
-                <li><a href="#certificates">Sertifikatlar</a></li>
-                <li><a href="#articles">Məqalələr</a></li>
-            </ul>
-            <button id="contactBtn" class="btn-main">Əlaqə</button>
-            <a href="ZaminOrucov_CV.pdf" target="_blank" class="btn-cv">
-                <i class="fas fa-file-download"></i> CV
-            </a>
+<nav class="navbar">
+    <div class="container nav-flex">
+        <a href="#home" class="logo">Zamin <span>Orucov</span></a>
+        <ul class="nav-links"><li style="--i:0"><a href="#home"><i class="fas fa-house"></i>Ana Səhifə</a></li><li style="--i:1"><a href="#about"><i class="fas fa-user"></i>Haqqımda</a></li><li style="--i:2"><a href="#experience"><i class="fas fa-briefcase"></i>Təcrübə</a></li><li style="--i:3"><a href="#skills"><i class="fas fa-code"></i>Texnologiyalar</a></li><li style="--i:4"><a href="#certificates"><i class="fas fa-award"></i>Sertifikatlar</a></li><li style="--i:5"><a href="#articles"><i class="fas fa-newspaper"></i>Məqalələr</a></li></ul>
+        <div class="nav-actions">
+            <button id="themeBtn" class="icon-btn" aria-label="Qaranlıq / işıqlı rejim"><i class="fas fa-moon"></i></button>
+            <button class="btn-main desk-only js-contact">Əlaqə</button>
+            <a href="ZaminOrucov_CV.pdf" target="_blank" class="btn-cv desk-only"><i class="fas fa-file-download"></i> CV</a>
+            <button id="burger" class="burger" aria-label="Menyu" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
         </div>
-    </nav>
+    </div>
+</nav>
 
-    <!-- HERO -->
-    <header class="hero">
-        <div class="container hero-grid">
-            <div class="hero-text">
-                <span class="top-tag">Proqram Mühəndisi & Təlimçi</span>
-                <h1>Professional Software Engineer <br>& <span class="highlight">Data Analitika</span></h1>
-                <p>7 ildən artıq təcrübə ilə Java, .NET və Data sahəsində professional tətbiqlərin hazırlanması.</p>
-                <div class="hero-actions">
-                    <a href="#articles" class="btn-dark">Məqalələri Oxu</a>
-                    <div class="quick-social">
-                        <a href="https://linkedin.com/in/zaminorucov" target="_blank"><i
-                                class="fab fa-linkedin"></i></a>
-                        <a href="https://github.com/zaminorucov" target="_blank"><i class="fab fa-github"></i></a>
-                    </div>
+<div class="drawer" id="drawer">
+    <ul><li style="--i:0"><a href="#home"><i class="fas fa-house"></i>Ana Səhifə</a></li><li style="--i:1"><a href="#about"><i class="fas fa-user"></i>Haqqımda</a></li><li style="--i:2"><a href="#experience"><i class="fas fa-briefcase"></i>Təcrübə</a></li><li style="--i:3"><a href="#skills"><i class="fas fa-code"></i>Texnologiyalar</a></li><li style="--i:4"><a href="#certificates"><i class="fas fa-award"></i>Sertifikatlar</a></li><li style="--i:5"><a href="#articles"><i class="fas fa-newspaper"></i>Məqalələr</a></li></ul>
+    <div class="drawer-actions">
+        <button class="btn-main js-contact">Əlaqə</button>
+        <a href="ZaminOrucov_CV.pdf" target="_blank" class="btn-cv"><i class="fas fa-file-download"></i> CV yüklə</a>
+    </div>
+</div>
+
+<header class="hero" id="home">
+    <canvas id="net" aria-hidden="true"></canvas>
+    <div class="container hero-grid">
+        <div class="hero-text">
+            <span class="top-tag">Proqram Mühəndisi &amp; Təlimçi</span>
+            <h1>Professional Software Engineer <br>&amp; <span class="highlight">Data Analitika</span></h1>
+            <div class="typing">&gt; <span id="typed">Java · .NET · Data</span><b></b></div>
+            <p>7 ildən artıq təcrübə ilə Java, .NET və Data sahəsində professional tətbiqlərin hazırlanması.</p>
+            <div class="hero-actions">
+                <a href="#articles" class="btn-dark">Məqalələri Oxu</a>
+                <button class="btn-ghost js-contact">Əlaqə saxla</button>
+                <div class="quick-social">
+                    <a href="https://linkedin.com/in/zaminorucov" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/zaminorucov" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
                 </div>
             </div>
-            <div class="hero-img-box">
+        </div>
+        <div class="hero-img-box">
+            <div class="photo">
                 <img src="Zamin.png" alt="Zamin Orucov">
             </div>
+            <span class="float f1"><i class="fab fa-java"></i> Java</span>
+            <span class="float f2"><i class="fab fa-microsoft"></i> .NET</span>
+            <span class="float f3"><i class="fas fa-chart-column"></i> Data</span>
         </div>
-    </header>
+    </div>
+</header>
 
-    
-    <section id="about" class="section">
-        <div class="container">
-            <h2 class="sec-title">Haqqımda</h2>
-            <div class="about-card">
-                <p>İnformasiya texnologiyaları və proqram təminatı mühəndisliyi sahəsində 7 ildən artıq peşəkar
-                    təcrübəyə malik, analitik düşüncə tərzi və nəticəyönümlü yanaşması ilə seçilən mütəxəssisəm.
-                    Texnologiyaya olan fundamental marağım hələ məktəb illərindən, kiçikmiqyaslı araşdırmalar və
-                    veb-layihələrlə başlamışdır. Akademik fəaliyyətim boyu nümayiş etdirdiyim yüksək göstəricilər
-                    nəticəsində həm orta, həm də ali təhsilimi fərqlənmə diplomları ilə başa vurmuşam.
+<div class="container stats">
+    <div class="stat reveal"><strong data-count="7">7</strong><em>+</em><span>il təcrübə</span></div>
+    <div class="stat reveal"><strong data-count="300">300</strong><em>+</em><span>tələbə</span></div>
+    <div class="stat reveal"><strong data-count="18">18</strong><span>sertifikat</span></div>
+    <div class="stat reveal"><strong data-count="4">4</strong><span>məqalə</span></div>
+</div>
 
-                    Peşəkar inkişafımı daim diqqət mərkəzində saxlayaraq, yerli və beynəlxalq platformalarda, xüsusilə
-                    Türkiyədə təşkil olunan bir çox ixtisaslaşmış kurs, seminar və elmi konfranslarda iştirak etmişəm.
-                    Bu müddət ərzində C# (.NET Core, ASP.NET, WPF) və Java texnologiyaları əsasında mürəkkəb masaüstü və
-                    veb tətbiqlərinin hazırlanması, data analitika və istifadəçi interfeyslərinin (GUI) dizaynı
-                    sahəsində dərin kompetensiyalar qazanmışam.
+<section id="about" class="section">
+    <div class="container">
+        <h2 class="sec-title reveal">Haqqımda</h2>
+        <div class="about-card reveal" id="aboutCard"><p>İnformasiya texnologiyaları və proqram təminatı mühəndisliyi sahəsində 7 ildən artıq peşəkar təcrübəyə malik, analitik düşüncə tərzi və nəticəyönümlü yanaşması ilə seçilən mütəxəssisəm. Texnologiyaya olan fundamental marağım hələ məktəb illərindən, kiçikmiqyaslı araşdırmalar və veb-layihələrlə başlamışdır. Akademik fəaliyyətim boyu nümayiş etdirdiyim yüksək göstəricilər nəticəsində həm orta, həm də ali təhsilimi fərqlənmə diplomları ilə başa vurmuşam.</p>
+<p>Peşəkar inkişafımı daim diqqət mərkəzində saxlayaraq, yerli və beynəlxalq platformalarda, xüsusilə Türkiyədə təşkil olunan bir çox ixtisaslaşmış kurs, seminar və elmi konfranslarda iştirak etmişəm. Bu müddət ərzində C# (.NET Core, ASP.NET, WPF) və Java texnologiyaları əsasında mürəkkəb masaüstü və veb tətbiqlərinin hazırlanması, data analitika və istifadəçi interfeyslərinin (GUI) dizaynı sahəsində dərin kompetensiyalar qazanmışam.</p>
+<p>Texnoloji trendləri və bazarın tələblərini yaxından izləyən bir mühəndis kimi, hazırda proqram təminatı ekosistemindəki biliklərimi daha da genişləndirməkdəyəm. Bu çərçivədə, mobil tətbiqlərin yaradılması və Apple ekosistemi üçün proqram təminatı hazırlanması məqsədilə Swift proqramlaşdırma dilini dərindən öyrənir, innovativ mobil həllərin tətbiqi istiqamətində praktiki araşdırmalar aparıram.</p>
+<p>Hazırda Naxçıvan Muxtar Respublikasının Əmək və Əhalinin Sosial müdafiəsi nazirliyində sözügedən sahədə işləyirəm. Eyni zamanda, sahə üzrə yazdığım məqalələr və keçdiyim peşəkar təlimlərlə bu günə qədər 300-dən çox tələbənin İT sahəsinə qazandırılmasında mentorluq etmişəm. Məqsədim ən son texnologiyaları (məsələn, Swift) mövcud təcrübəmlə sintez edərək, daha genişmiqyaslı və effektiv rəqəmsal məhsullar ərsəyə gətirməkdir.</p>
+</div>
+        <button class="more-btn mob-only" id="aboutMore">Davamını oxu</button>
+    </div>
+</section>
 
-                    Texnoloji trendləri və bazarın tələblərini yaxından izləyən bir mühəndis kimi, hazırda proqram
-                    təminatı ekosistemindəki biliklərimi daha da genişləndirməkdəyəm. Bu çərçivədə, mobil tətbiqlərin
-                    yaradılması və Apple ekosistemi üçün proqram təminatı hazırlanması məqsədilə Swift proqramlaşdırma
-                    dilini dərindən öyrənir, innovativ mobil həllərin tətbiqi istiqamətində praktiki araşdırmalar
-                    aparıram.
+<section id="experience" class="section bg-light">
+    <div class="container narrow">
+        <h2 class="sec-title reveal">İş təcrübəsi</h2>
+        <div class="timeline"><div class="job reveal"><button class="job-head" aria-expanded="false"><span class="job-date">2025 – hazırda</span><span class="job-title"><strong>Mütəxəssis</strong><small>Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyi</small></span><i class="fas fa-chevron-down"></i></button><div class="job-body"><div><ul><li>Data analitika sahəsində məlumatların emalı, hesabatların hazırlanması və qərar qəbuletməyə dəstək.</li><li>Layihələrin idarə edilməsi, iş planlarının hazırlanması və icrasına nəzarət.</li><li>İstifadəçi interfeyslərinin (GUI) dizaynı və optimallaşdırılması.</li><li>«Karyera körpüsü» layihəsinin icraçı komanda üzvü.</li></ul></div></div></div>
+<div class="job reveal"><button class="job-head" aria-expanded="false"><span class="job-date">2023 – 2024</span><span class="job-title"><strong>Təsisçi və Baş direktor</strong><small>Xcode.edu.az (Xcode Academy)</small></span><i class="fas fa-chevron-down"></i></button><div class="job-body"><div><ul><li>Təhsil və proqramlaşdırma sahəsində innovativ təlim proqramlarının hazırlanması və həyata keçirilməsi.</li><li>Akademiyanın strategiyasının müəyyənləşdirilməsi, idarə olunması və inkişaf etdirilməsi.</li><li>Tələbələrə və təlimçilərə dəstək, tədris prosesinin keyfiyyətinə nəzarət.</li><li>Proqramlaşdırma və texnologiya sahəsində kadr yetişdirilməsi layihələrinin idarə olunması.</li></ul></div></div></div>
+<div class="job reveal"><button class="job-head" aria-expanded="false"><span class="job-date">2019 – 2021</span><span class="job-title"><strong>Proqramlaşdırma təlimçisi</strong><small>Kiberkod Akademiya</small></span><i class="fas fa-chevron-down"></i></button><div class="job-body"><div><ul><li>100-dən çox onlayn və üz-üzə tələbəyə Java, C#, WPF və ASP.NET üzrə təlim.</li><li>Pedaqoji bacarıqların və proqramlaşdırma biliklərinin inkişafı.</li></ul></div></div></div>
+</div>
+    </div>
+</section>
 
-                    Hazırda Naxçıvan Muxtar Respublikasının Əmək və Əhalinin Sosial müdafiəsi nazirliyində sözügedən sahədə işləyirəm. Eyni zamanda, sahə üzrə yazdığım məqalələr və
-                    keçdiyim peşəkar təlimlərlə bu günə qədər 300-dən çox tələbənin İT sahəsinə qazandırılmasında
-                    mentorluq etmişəm. Məqsədim ən son texnologiyaları (məsələn, Swift) mövcud təcrübəmlə sintez edərək,
-                    daha genişmiqyaslı və effektiv rəqəmsal məhsullar ərsəyə gətirməkdir.</p>
-            </div> 
-        </div>
-    </section> 
+<section id="skills" class="section">
+    <div class="container">
+        <h2 class="sec-title reveal">Texnologiyalar</h2>
+        <div class="chips" id="skillChips"><button class="chip active" data-cat="all">Hamısı</button><button class="chip" data-cat="backend">Backend</button><button class="chip" data-cat="desktop">Desktop</button><button class="chip" data-cat="web">Web</button><button class="chip" data-cat="data">Data</button><button class="chip" data-cat="mobile">Mobil</button></div>
+        <div class="grid-container swipe" id="skillGrid"><article class="skill-card reveal tilt" data-cat="backend desktop"><i class="fab fa-microsoft icon-blue"></i><h3>.NET Ekosistemi</h3><p>C#, ASP.NET Core, WPF, Entity Framework</p></article>
+<article class="skill-card reveal tilt" data-cat="backend desktop"><i class="fab fa-java icon-orange"></i><h3>Java İnkişafı</h3><p>Java SE/EE, Swing, Desktop Solutions</p></article>
+<article class="skill-card reveal tilt" data-cat="data"><i class="fas fa-database icon-green"></i><h3>Data Analitika</h3><p>SQL Server, Data Visualization, Reporting</p></article>
+<article class="skill-card reveal tilt" data-cat="web backend"><i class="fas fa-code icon-fullstack"></i><h3>Full Stack Web</h3><p>Frontend (HTML, CSS, JS) və Backend (ASP.NET, Node.js) texnologiyaları ilə müasir veb həllər.</p></article>
+<article class="skill-card reveal tilt" data-cat="data"><i class="fas fa-database icon-sql"></i><h3>SQL & Database Design</h3><p>Relasiyalı məlumat bazalarının arxitekturası, T-SQL, optimallaşdırma və mürəkkəb sorğuların (queries) yazılması.</p></article>
+<article class="skill-card reveal tilt" data-cat="mobile"><i class="fab fa-swift icon-swift"></i><h3>Swift & iOS Development</h3><p>iPhone və iPad üçün sürətli və təhlükəsiz mobil tətbiqlərin hazırlanması.</p></article>
+</div>
+        <div class="dots mob-only" data-for="skillGrid"></div>
+    </div>
+</section>
 
-    <section id="skills" class="section bg-light">
-        <div class="container">
-            <h2 class="sec-title">Texnologiyalar</h2>
-            <div class="grid-container">
-                <div class="skill-card">
-                    <i class="fab fa-microsoft icon-blue"></i>
-                    <h3>.NET Ekosistemi</h3>
-                    <p>C#, ASP.NET Core, WPF, Entity Framework</p>
-                </div>
-                <div class="skill-card">
-                    <i class="fab fa-java icon-orange"></i>
-                    <h3>Java İnkişafı</h3>
-                    <p>Java SE/EE, Swing, Desktop Solutions</p>
-                </div>
-                <div class="skill-card">
-                    <i class="fas fa-database icon-green"></i>
-                    <h3>Data Analitika</h3>
-                    <p>SQL Server, Data Visualization, Reporting</p>
-                </div>
-                <div class="skill-card">
-                    <i class="fas fa-code icon-fullstack"></i>
-                    <h3>Full Stack Web</h3>
-                    <p>Frontend (HTML, CSS, JS) və Backend (ASP.NET, Node.js) texnologiyaları ilə müasir veb həllər.</p>
-                </div>
-                <div class="skill-card">
-                    <div class="icon-wrapper">
-                        <i class="fas fa-database icon-sql"></i>
-                    </div>
-                    <h3>SQL & Database Design</h3>
-                    <p>Relasiyalı məlumat bazalarının arxitekturası, T-SQL, optimallaşdırma və mürəkkəb sorğuların
-                        (queries) yazılması.</p>
-                </div>
-                <div class="skill-card">
-                    <i class="fab fa-swift icon-swift"></i>
-                    <h3>Swift & iOS Development</h3>
-                    <p>iPhone və iPad üçün sürətli və təhlükəsiz mobil tətbiqlərin hazırlanması.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section id="certificates" class="section bg-light">
-        <div class="container">
-            <h2 class="sec-title">Sertifikatlar & Nailiyyətlər</h2>
-            <div class="grid-container">
-                <a href="#" target="_blank" class="cert-card-link">
-                    <div class="cert-card">
-                        <i class="fab fa-linux cert-icon"></i>
-                        <h3>Linux for Absolute Beginners</h3>
-                        <p>Joseph Delgadillo — Udemy</p>
-                        <span class="year">2018</span>
-                    </div>
-                </a>
-                <a href="#" target="_blank" class="cert-card-link">
-                    <div class="cert-card">
-                        <i class="fas fa-globe cert-icon"></i>
-                        <h3>Komple Uygulamalı Web Geliştirme</h3>
-                        <p>Sadık Turan: Neos Yazılım Academy</p>
-                        <span class="year">2019</span>
-                    </div>
-                </a>
+<section id="certificates" class="section bg-light">
+    <div class="container">
+        <h2 class="sec-title reveal">Sertifikatlar &amp; Nailiyyətlər</h2>
+        <div class="chips" id="certChips"><button class="chip active" data-year="all">Hamısı</button><button class="chip" data-year="2025">2025</button><button class="chip" data-year="2024">2024</button><button class="chip" data-year="2023">2023</button><button class="chip" data-year="2022">2022</button><button class="chip" data-year="2021">2021</button><button class="chip" data-year="2020">2020</button><button class="chip" data-year="2019">2019</button><button class="chip" data-year="2018">2018</button></div>
+        <div class="grid-container" id="certGrid"><div class="cert-card reveal" data-year="2018">
+    <i class="fab fa-linux cert-icon"></i>
+    <div class="cert-body"><h3>Linux for Absolute Beginners</h3><p>Joseph Delgadillo — Udemy</p></div>
+    <div class="cert-meta"><span class="year">2018</span></div>
+</div>
+<div class="cert-card reveal" data-year="2019">
+    <i class="fas fa-globe cert-icon"></i>
+    <div class="cert-body"><h3>Komple Uygulamalı Web Geliştirme</h3><p>Sadık Turan: Neos Yazılım Academy</p></div>
+    <div class="cert-meta"><span class="year">2019</span></div>
+</div>
+<div class="cert-card reveal" data-year="2019">
+    <i class="fab fa-java cert-icon"></i>
+    <div class="cert-body"><h3>Java Programing Fundamentals</h3><p>Nazir Hakim — Udemy</p></div>
+    <div class="cert-meta"><span class="year">2019</span></div>
+</div>
+<div class="cert-card reveal" data-year="2020">
+    <i class="fab fa-python cert-icon"></i>
+    <div class="cert-body"><h3>Python for Data Science and AI</h3><p>Knowasap Training — Udemy</p></div>
+    <div class="cert-meta"><span class="year">2020</span></div>
+</div>
+<a class="cert-card reveal" data-year="2021" href="https://www.udemy.com/certificate/UC-febb7c23-ac0e-4039-8f93-2a618ffd756d/" target="_blank" rel="noopener">
+    <i class="fab fa-microsoft cert-icon"></i>
+    <div class="cert-body"><h3>Microsoft Certified</h3><p>Alperen Türkmenler — Udemy</p></div>
+    <div class="cert-meta"><span class="year">2021</span><span class="verify">Yoxla <i class="fas fa-arrow-up-right-from-square"></i></span></div>
+</a>
+<div class="cert-card reveal" data-year="2021">
+    <i class="fas fa-database cert-icon"></i>
+    <div class="cert-body"><h3>SQL Server Veri Tabanı Programlama</h3><p>Cihan Özhan — Udemy</p></div>
+    <div class="cert-meta"><span class="year">2021</span></div>
+</div>
+<div class="cert-card reveal" data-year="2022">
+    <i class="fas fa-chart-pie cert-icon"></i>
+    <div class="cert-body"><h3>Data Analysis with Excel and Power BI</h3><p>Biswarup Sahu — Udemy</p></div>
+    <div class="cert-meta"><span class="year">2022</span></div>
+</div>
+<div class="cert-card reveal" data-year="2022">
+    <i class="fas fa-brain cert-icon"></i>
+    <div class="cert-body"><h3>Introduction to Machine Learning</h3><p>Coursera</p></div>
+    <div class="cert-meta"><span class="year">2022</span></div>
+</div>
+<div class="cert-card reveal" data-year="2022">
+    <i class="fas fa-file-excel cert-icon"></i>
+    <div class="cert-body"><h3>Advanced Excel for Data Analysis</h3><p>LinkedIn Learning</p></div>
+    <div class="cert-meta"><span class="year">2022</span></div>
+</div>
+<div class="cert-card reveal" data-year="2023">
+    <i class="fas fa-table cert-icon"></i>
+    <div class="cert-body"><h3>Oracle Veritabanı Programlama</h3><p>Cihan Özhan — Udemy</p></div>
+    <div class="cert-meta"><span class="year">2023</span></div>
+</div>
+<a class="cert-card reveal" data-year="2024" href="https://www.udemy.com/certificate/UC-aeff15ff-0946-488a-bb54-8ca45450df8b/" target="_blank" rel="noopener">
+    <i class="fas fa-laptop-code cert-icon"></i>
+    <div class="cert-body"><h3>C# Programlama Dili</h3><p>Cihan Özhan — Udemy</p></div>
+    <div class="cert-meta"><span class="year">2024</span><span class="verify">Yoxla <i class="fas fa-arrow-up-right-from-square"></i></span></div>
+</a>
+<a class="cert-card reveal" data-year="2024" href="https://www.udemy.com/certificate/UC-a60d894f-66df-4ed3-baee-4f583534b347/" target="_blank" rel="noopener">
+    <i class="fas fa-mobile-alt cert-icon"></i>
+    <div class="cert-body"><h3>Mobil Programlama Dart & Flutter</h3><p>Maximillan Schwarzmüller — Udemy</p></div>
+    <div class="cert-meta"><span class="year">2024</span><span class="verify">Yoxla <i class="fas fa-arrow-up-right-from-square"></i></span></div>
+</a>
+<a class="cert-card reveal" data-year="2025" href="https://www.coursera.org/account/accomplishments/verify/0P7BX79PERA9" target="_blank" rel="noopener">
+    <i class="fas fa-lightbulb cert-icon"></i>
+    <div class="cert-body"><h3>Data-Driven Decisions</h3><p>Amanda Brophy — Google</p></div>
+    <div class="cert-meta"><span class="year">2025</span><span class="verify">Yoxla <i class="fas fa-arrow-up-right-from-square"></i></span></div>
+</a>
+<a class="cert-card reveal" data-year="2025" href="https://www.coursera.org/account/accomplishments/verify/JPEYYX7889YW" target="_blank" rel="noopener">
+    <i class="fas fa-project-diagram cert-icon"></i>
+    <div class="cert-body"><h3>Project Management Fundamentals</h3><p>Marni Baker-Stein — Microsoft</p></div>
+    <div class="cert-meta"><span class="year">2025</span><span class="verify">Yoxla <i class="fas fa-arrow-up-right-from-square"></i></span></div>
+</a>
+<a class="cert-card reveal" data-year="2025" href="https://www.coursera.org/account/accomplishments/verify/8G0535XPX4VY" target="_blank" rel="noopener">
+    <i class="fas fa-info-circle cert-icon"></i>
+    <div class="cert-body"><h3>Data, Data, Everywhere</h3><p>Amanda Brophy — Google</p></div>
+    <div class="cert-meta"><span class="year">2025</span><span class="verify">Yoxla <i class="fas fa-arrow-up-right-from-square"></i></span></div>
+</a>
+<a class="cert-card reveal" data-year="2025" href="https://www.coursera.org/account/accomplishments/verify/7OAURFV6NQHQ" target="_blank" rel="noopener">
+    <i class="fas fa-vial cert-icon"></i>
+    <div class="cert-body"><h3>Python for Data Science & AI</h3><p>Joseph Santarcangelo — IBM</p></div>
+    <div class="cert-meta"><span class="year">2025</span><span class="verify">Yoxla <i class="fas fa-arrow-up-right-from-square"></i></span></div>
+</a>
+<a class="cert-card reveal" data-year="2025" href="https://www.coursera.org/account/accomplishments/verify/EYGR72ILC2QQ" target="_blank" rel="noopener">
+    <i class="fas fa-broom cert-icon"></i>
+    <div class="cert-body"><h3>Process Data from Dirty to Clean</h3><p>Amanda Brophy — Google</p></div>
+    <div class="cert-meta"><span class="year">2025</span><span class="verify">Yoxla <i class="fas fa-arrow-up-right-from-square"></i></span></div>
+</a>
+<a class="cert-card reveal" data-year="2025" href="https://www.coursera.org/account/accomplishments/verify/9SSW6H2520TM" target="_blank" rel="noopener">
+    <i class="fas fa-search cert-icon"></i>
+    <div class="cert-body"><h3>Prepare Data for Exploration</h3><p>Amanda Brophy — Google</p></div>
+    <div class="cert-meta"><span class="year">2025</span><span class="verify">Yoxla <i class="fas fa-arrow-up-right-from-square"></i></span></div>
+</a>
+</div>
+        <button class="more-btn" id="certMore">Hamısını göstər</button>
+    </div>
+</section>
 
-                <a href="#" target="_blank" class="cert-card-link">
-                    <div class="cert-card">
-                        <i class="fab fa-java cert-icon"></i>
-                        <h3>Java Programing Fundamentals</h3>
-                        <p>Nazir Hakim — Udemy</p>
-                        <span class="year">2019</span>
-                    </div>
-                </a>
-                <a href="#" target="_blank" class="cert-card-link">
-                    <div class="cert-card">
-                        <i class="fab fa-python cert-icon"></i>
-                        <h3>Python for Data Science and AI</h3>
-                        <p>Knowasap Training — Udemy</p>
-                        <span class="year">2020</span>
-                    </div>
-                </a>
-                <a href="https://www.udemy.com/certificate/UC-febb7c23-ac0e-4039-8f93-2a618ffd756d/" target="_blank"
-                    class="cert-card-link">
-                    <div class="cert-card">
-                        <i class="fab fa-microsoft cert-icon"></i>
-                        <h3>Microsoft Certified</h3>
-                        <p>Alperen Türkmenler — Udemy</p>
-                        <span class="year">2021</span>
-                    </div>
-                </a>
-
-                <a href="#" target="_blank" class="cert-card-link">
-                    <div class="cert-card">
-                        <i class="fas fa-database cert-icon"></i>
-                        <h3>SQL Server Veri Tabanı Programlama</h3>
-                        <p>Cihan Özhan — Udemy</p>
-                        <span class="year">2021</span>
-                    </div>
-                </a>
-                <a href="#" target="_blank" class="cert-card-link">
-                    <div class="cert-card">
-                        <i class="fas fa-chart-pie cert-icon"></i>
-                        <h3>Data Analysis with Excel and Power BI</h3>
-                        <p>Biswarup Sahu — Udemy</p>
-                        <span class="year">2022</span>
-                    </div>
-                </a>
-
-                <a href="#" target="_blank" class="cert-card-link">
-                    <div class="cert-card">
-                        <i class="fas fa-brain cert-icon"></i>
-                        <h3>Introduction to Machine Learning</h3>
-                        <p>Coursera</p>
-                        <span class="year">2022</span>
-                    </div>
-                </a>
-
-                <a href="#" target="_blank" class="cert-card-link">
-                    <div class="cert-card">
-                        <i class="fas fa-file-excel cert-icon"></i>
-                        <h3>Advanced Excel for Data Analysis</h3>
-                        <p>LinkedIn Learning</p>
-                        <span class="year">2022</span>
-                    </div>
-                </a>
-                <a href="#" target="_blank" class="cert-card-link">
-                    <div class="cert-card">
-                        <i class="fas fa-table cert-icon"></i>
-                        <h3>Oracle Veritabanı Programlama</h3>
-                        <p>Cihan Özhan — Udemy</p>
-                        <span class="year">2023</span>
-                    </div>
-                </a>
-                <a href="https://www.udemy.com/certificate/UC-aeff15ff-0946-488a-bb54-8ca45450df8b/" target="_blank"
-                    class="cert-card-link">
-                    <div class="cert-card">
-                        <i class="fas fa-laptop-code cert-icon"></i>
-                        <h3>C# Programlama Dili</h3>
-                        <p>Cihan Özhan — Udemy</p>
-                        <span class="year">2024</span>
-                    </div>
-                </a>
-
-                <a href="https://www.udemy.com/certificate/UC-a60d894f-66df-4ed3-baee-4f583534b347/" target="_blank"
-                    class="cert-card-link">
-                    <div class="cert-card">
-                        <i class="fas fa-mobile-alt cert-icon"></i>
-                        <h3>Mobil Programlama Dart & Flutter</h3>
-                        <p>Maximillan Schwarzmüller — Udemy</p>
-                        <span class="year">2024</span>
-                    </div>
-                </a>
-                <a href="https://www.coursera.org/account/accomplishments/verify/0P7BX79PERA9" target="_blank"
-                    class="cert-card-link">
-                    <div class="cert-card">
-                        <i class="fas fa-lightbulb cert-icon"></i>
-                        <h3>Data-Driven Decisions</h3>
-                        <p>Amanda Brophy — Google</p>
-                        <span class="year">2025</span>
-                    </div>
-                </a>
-
-                <a href="https://www.coursera.org/account/accomplishments/verify/JPEYYX7889YW" target="_blank"
-                    class="cert-card-link">
-                    <div class="cert-card">
-                        <i class="fas fa-project-diagram cert-icon"></i>
-                        <h3>Project Management Fundamentals</h3>
-                        <p>Marni Baker-Stein — Microsoft</p>
-                        <span class="year">2025</span>
-                    </div>
-                </a>
-
-                <a href="https://www.coursera.org/account/accomplishments/verify/8G0535XPX4VY" target="_blank"
-                    class="cert-card-link">
-                    <div class="cert-card">
-                        <i class="fas fa-info-circle cert-icon"></i>
-                        <h3>Data, Data, Everywhere</h3>
-                        <p>Amanda Brophy — Google</p>
-                        <span class="year">2025</span>
-                    </div>
-                </a>
-
-                <a href="https://www.coursera.org/account/accomplishments/verify/7OAURFV6NQHQ" target="_blank"
-                    class="cert-card-link">
-                    <div class="cert-card">
-                        <i class="fas fa-vial cert-icon"></i>
-                        <h3>Python for Data Science & AI</h3>
-                        <p>Joseph Santarcangelo — IBM</p>
-                        <span class="year">2025</span>
-                    </div>
-                </a>
-
-                <a href="https://www.coursera.org/account/accomplishments/verify/EYGR72ILC2QQ" target="_blank"
-                    class="cert-card-link">
-                    <div class="cert-card">
-                        <i class="fas fa-broom cert-icon"></i>
-                        <h3>Process Data from Dirty to Clean</h3>
-                        <p>Amanda Brophy — Google</p>
-                        <span class="year">2025</span>
-                    </div>
-                </a>
-
-                <a href="https://www.coursera.org/account/accomplishments/verify/9SSW6H2520TM" target="_blank"
-                    class="cert-card-link">
-                    <div class="cert-card">
-                        <i class="fas fa-search cert-icon"></i>
-                        <h3>Prepare Data for Exploration</h3>
-                        <p>Amanda Brophy — Google</p>
-                        <span class="year">2025</span>
-                    </div>
-                </a>
-
-            </div>
-        </div>
-    </section>
-    <section id="articles" class="section bg-light">
-        <div class="container">
-            <h2 class="sec-title">Məqalələrim</h2>
-            <div class="articles-grid">
+<section id="articles" class="section">
+    <div class="container">
+        <h2 class="sec-title reveal">Məqalələrim</h2>
+        <div class="articles-grid swipe" id="artGrid">
                 <a href="https://medium.com/@zaminorujov/power-bi-vs-tableau-which-one-should-you-choose-in-2025-e68ada94248c"
-                    target="_blank" class="article-card-link">
+                    target="_blank" class="article-card-link reveal" rel="noopener">
                     <article class="article-card">
                         <div class="article-badge">Data Analitika</div>
                         <h3>Power BI vs Tableau: Which One Should You Choose in 2025?</h3>
@@ -316,7 +228,7 @@
                     </article>
                 </a>
                 <a href="https://medium.com/@zaminorujov/the-hidden-power-of-excel-discovering-the-magic-of-power-query-09ed5b312567"
-                    target="_blank" class="article-card-link">
+                    target="_blank" class="article-card-link reveal" rel="noopener">
                     <article class="article-card">
                         <div class="article-badge">Excel / ETL</div>
                         <h3>The Hidden Power of Excel: Discovering the Magic of Power Query</h3>
@@ -329,7 +241,7 @@
                     </article>
                 </a>
                 <a href="https://medium.com/@zaminorujov/c-encapsulation-property-and-prop-5eee10072f46" target="_blank"
-                    class="article-card-link">
+                    class="article-card-link reveal" rel="noopener">
                     <article class="article-card">
                         <div class="article-badge">C# / OOP</div>
                         <h3>C# “ENCAPSULATION, PROPERTY AND PROP”</h3>
@@ -342,7 +254,7 @@
                     </article>
                 </a>
                 <a href="https://medium.com/@zaminorujov/c-constructor-and-destructor-methods-de7478ca972d"
-                    target="_blank" class="article-card-link">
+                    target="_blank" class="article-card-link reveal" rel="noopener">
                     <article class="article-card">
                         <div class="article-badge">C# / OOP</div>
                         <h3>C# “CONSTRUCTOR AND DESTRUCTOR” METHODS</h3>
@@ -356,12 +268,13 @@
                 </a>
 
             </div>
-        </div>
-    </section>
-    </section>
-    <div id="contactModal" class="modal">
+        <div class="dots mob-only" data-for="artGrid"></div>
+    </div>
+</section>
+
+<div id="contactModal" class="modal">
         <div class="modal-content">
-            <span class="close-btn">&times;</span>
+            <button class="close-btn" aria-label="Bağla">&times;</button>
             <h2>Əlaqə</h2>
             <p>Mənimlə əlaqə saxlamaq üçün platforma seçin:</p>
             <div class="social-btns">
@@ -382,13 +295,11 @@
         </div>
     </div>
 
-    <footer>
-        <div class="container">
-            <p>&copy; 2026 Zamin Orucov. Professional Software Engineer.</p>
-        </div>
-    </footer>
+<footer><div class="container"><p>&copy; 2026 Zamin Orucov. Professional Software Engineer.</p></div></footer>
 
-    <script src="script.js"></script>
+<button class="to-top" id="toTop" aria-label="Yuxarı"><i class="fas fa-arrow-up"></i></button>
+<nav class="tabbar"><a href="#home"><i class="fas fa-house"></i><span>Əsas</span></a><a href="#experience"><i class="fas fa-briefcase"></i><span>Təcrübə</span></a><a href="#skills"><i class="fas fa-code"></i><span>Bacarıq</span></a><a href="#certificates"><i class="fas fa-award"></i><span>Sertifikat</span></a><a href="#articles"><i class="fas fa-newspaper"></i><span>Məqalə</span></a></nav>
+
+<script src="script.js"></script>
 </body>
-
 </html>
